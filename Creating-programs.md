@@ -1,0 +1,2 @@
+# Creating programs
+In this program you can create your own programs with the Coding tool. The language is C# and the default code is for a simple console application. It is made so you can share the code you write with the community. Please don't abuse this tool for things that could be harmfull in any way.
